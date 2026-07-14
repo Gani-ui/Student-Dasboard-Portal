@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mits Student Portal</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!--sidebar-->
+        <aside>
+
+            <div class="sidebar-header">
+
+                <h2>MITS</h2>
+
+                <p>Student Portal</p>
+
+            </div>
+
+            <div class="student-info">
+
+                <img src="Student_Photo.jpg" alt="Student">
+
+                <h3>Suresh</h3>
+
+                <p>ECE • 4th Year</p>
+
+                <!-- <span class="status">🟢 Online</span> -->
+
+            </div>
+
+            <ul>
+
+                <li onclick="showPage('home')">🏠 Home</li>
+
+                <li onclick="showPage('profile')">👤 Profile</li>
+
+                <li onclick="showPage('courses')">📚 Courses</li>
+
+                <li onclick="showPage('attendance')">📅 Attendance</li>
+
+                <li onclick="showPage('exams')">📝 Exams</li>
+
+                <li onclick="showPage('results')">📊 Results</li>
+
+                <li onclick="showPage('settings')">⚙ Settings</li>
+
+                <li onclick="showPage('about')">ℹ About</li>
+
+                <li onclick="showPage('contact')">📞 Contact</li>
+
+            </ul>
+
+        </aside>
+        <main>
+            <header class="top-header">
+
+                <div class="header-left">
+
+                    <h2 id="greeting">Good Morning, Suresh 👋</h2>
+
+                    <p>Welcome back to your dashboard.</p>
+
+                </div>
+
+                <div class="header-right">
+
+                    <span id="currentDate"></span>
+
+                    <span id="currentTime"></span>
+
+                    <button onclick="logout()">Logout</button>
+
+                </div>
+
+            </header>
+            <!-------home------>
+            <section id="home" class="page">
+                <h2>Dashboard Overview</h2>
+                <!---- Dashboard Section----->
+                <div class="cards">
+                    <div class="card">
+                        <div class="card-icon">📚</div>
+
+                        <h3>Courses</h3>
+
+                        <h1>6</h1>
+
+                        <p>Total Courses</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">📅</div>
+
+                        <h3>Attendance</h3>
+
+                        <h1>85%</h1>
+
+                        <p>Overall Attendance</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">🏆</div>
+
+                        <h3>CGPA</h3>
+
+                        <h1>8.9</h1>
+
+                        <p>Current CGPA</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">📝</div>
+
+                        <h3>Exams</h3>
+
+                        <h1>3</h1>
+
+                        <p>Upcoming Exams</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-row">
+
+                    <div class="info-card">
+
+                        <h3>📅 Today's Schedule</h3>
+
+                        <ul>
+
+                            <li>
+                                <span>09:30 AM</span>
+                                <span>Java Programming</span>
+                            </li>
+
+                            <li>
+                                <span>11:00 AM</span>
+                                <span>VLSI Design</span>
+                            </li>
+
+                            <li>
+                                <span>02:00 PM</span>
+                                <span>Embedded Systems Lab</span>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <div class="info-card">
+
+                        <h3>📢 Latest Announcements</h3>
+
+                        <ul>
+
+                            <li>Semester Exams start from <b>20 July</b></li>
+
+                            <li>Workshop registration closes on <b>18 July</b></li>
+
+                            <li>Library will remain closed on Friday.</li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!---- Profile Section ----->
+
+            <section id="profile" class="page">
+
+                <h2>Student Profile</h2>
+
+                <div class="profile-card">
+
+                    <div class="profile-header">
+
+                        <img src="Student_Photo.jpg" alt="Student">
+
+                        <h2>Suresh</h2>
+
+                        <p>Roll No : 123456789</p>
+
+                        <p>Electronics & Communication Engineering</p>
+
+                    </div>
+
+                    <hr>
+
+                    <div class="profile-content">
+
+                        <h3>🎓 Academic Information</h3>
+
+                        <div class="profile-details">
+
+                            <div>
+                                <strong>Year</strong>
+                                <span>4th Year</span>
+                            </div>
+
+                            <div>
+                                <strong>Semester</strong>
+                                <span>7</span>
+                            </div>
+
+                            <div>
+                                <strong>CGPA</strong>
+                                <span>8.9</span>
+                            </div>
+
+                        </div>
+
+                        <h3>📧 Contact Information</h3>
+
+                        <div class="profile-details">
+
+                            <div>
+                                <strong>Name</strong>
+                                <input type="text" id="name" value="Suresh" disabled>
+                            </div>
+
+                            <div>
+                                <strong>Email</strong>
+                                <input type="email" id="email" value="suresh@gmail.com" disabled>
+                            </div>
+
+                            <div>
+                                <strong>Phone</strong>
+                                <input type="text" id="phone" value="+91 9876543210" disabled>
+                            </div>
+
+                        </div>
+
+                        <button id="editBtn" onclick="editProfile()">
+                            Edit Profile
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Courses Section -->
+
+            <section id="courses" class="page">
+
+                <div class="info-card">
+
+                    <h2>Semester Information</h2><br>
+
+                    <div class="table-container">
+                        <table border="1" cellpadding="10">
+
+                            <tr>
+                                <td><b>Branch</b></td>
+                                <td>Electronics and Communication Engineering</td>
+                            </tr>
+
+                            <tr>
+                                <td><b>Semester</b></td>
+                                <td>7th Semester</td>
+                            </tr>
+
+                            <tr>
+                                <td><b>Academic Year</b></td>
+                                <td>2025 - 2026</td>
+                            </tr>
+
+                            <tr>
+                                <td><b>Total Courses</b></td>
+                                <td>6</td>
+                            </tr>
+
+                            <tr>
+                                <td><b>Total Credits</b></td>
+                                <td>21</td>
+                            </tr>
+
+                        </table>
+                    </div>
+
+                </div>
+
+                <br><br>
+
+                <h2>Courses</h2>
+                <div class="course-grid">
+
+                    <div class="course-card">
+
+                        <div class="course-icon">🖥️</div>
+
+                        <h3>VLSI Design</h3>
+
+                        <p>Faculty : Dr. Kumar</p>
+
+                        <p>Credits : 4</p>
+
+                    </div>
+
+                    <div class="course-card">
+
+                        <div class="course-icon">☕</div>
+
+                        <h3>Java Programming</h3>
+
+                        <p>Faculty : Mr. Rahul</p>
+
+                        <p>Credits : 3</p>
+
+                    </div>
+
+                    <div class="course-card">
+
+                        <div class="course-icon">⚡</div>
+
+                        <h3>Digital Electronics</h3>
+
+                        <p>Faculty : Dr. Sharma</p>
+
+                        <p>Credits : 4</p>
+
+                    </div>
+
+                    <div class="course-card">
+
+                        <div class="course-icon">📡</div>
+
+                        <h3>Communication System</h3>
+
+                        <p>Faculty : Mr. Arjun</p>
+
+                        <p>Credits : 3</p>
+
+                    </div>
+
+                    <div class="course-card">
+
+                        <div class="course-icon">🤖</div>
+
+                        <h3>Embedded System</h3>
+
+                        <p>Faculty : Dr. Mehta</p>
+
+                        <p>Credits : 4</p>
+
+                    </div>
+
+                    <div class="course-card">
+
+                        <div class="course-icon">📶</div>
+
+                        <h3>Radar Engineering</h3>
+
+                        <p>Faculty : Dr. jaswanth</p>
+
+                        <p>Credits : 3</p>
+
+                    </div>
+
+                </div>
+                <br><br>
+                <div class="info-card">
+
+                    <h2>Upcoming Assignments</h2><br>
+                    <div class="table-container">
+                        <table border="1" cellpadding="10">
+
+                            <tr>
+                                <th>Subject</th>
+                                <th>Assignment</th>
+                                <th>Due Date</th>
+                            </tr>
+
+
+                            <tr>
+                                <td>VLSI Design</td>
+                                <td>CMOS Design Report</td>
+                                <td>20 July 2026</td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Java Programming</td>
+                                <td>OOP Project</td>
+                                <td>25 July 2026</td>
+                            </tr>
+
+
+                            <tr>
+                                <td>Embedded Systems</td>
+                                <td>Microcontroller Task</td>
+                                <td>30 July 2026</td>
+                            </tr>
+
+
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Attendance -->
+
+            <section id="attendance" class="page">
+                <h2>Attendance Overview</h2><br>
+                <div class="cards">
+
+                    <div class="card">
+                        <div class="card-icon">📊</div>
+                        <h3>Overall</h3>
+                        <h1>85%</h1>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">✅</div>
+                        <h3>Attended</h3>
+                        <h1>272</h1>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">❌</div>
+                        <h3>Missed</h3>
+                        <h1>48</h1>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">🎯</div>
+                        <h3>Required</h3>
+                        <h1>75%</h1>
+                    </div>
+
+                </div>
+                <br><br>
+                <h2>Attendance Progress</h2>
+                <br>
+                <div class="attendance-item">
+
+                    <div class="attendance-header">
+                        <span>VLSI Design</span>
+                        <span>90%</span>
+                    </div>
+
+                    <progress value="90" max="100"></progress>
+
+                </div>
+
+                <div class="attendance-item">
+
+                    <div class="attendance-header">
+                        <span>Java Programming</span>
+                        <span>85%</span>
+                    </div>
+
+                    <progress value="85" max="100"></progress>
+
+                </div>
+
+                <div class="attendance-item">
+
+                    <div class="attendance-header">
+                        <span>Digital Electronics</span>
+                        <span>88%</span>
+                    </div>
+
+                    <progress value="88" max="100"></progress>
+
+                </div>
+
+                <div class="attendance-item">
+
+                    <div class="attendance-header">
+                        <span>Communication Systems</span>
+                        <span>82%</span>
+                    </div>
+
+                    <progress value="82" max="100"></progress>
+
+                </div>
+
+                <div class="attendance-item">
+
+                    <div class="attendance-header">
+                        <span>Embedded Systems</span>
+                        <span>79%</span>
+                    </div>
+
+                    <progress value="79" max="100"></progress>
+
+                </div>
+
+                <div class="attendance-item">
+
+                    <div class="attendance-header">
+                        <span>Radar Engineering</span>
+                        <span>87%</span>
+                    </div>
+
+                    <progress value="87" max="100"></progress>
+
+                </div>
+                <br>
+                <br>
+
+                <div class="info-card">
+
+                    <h2>Subject Wise Attendance</h2><br>
+
+                    <div class="table-container">
+                        <table border="1" cellpadding="10">
+
+                            <tr>
+
+                                <th>Subject</th>
+                                <th>Total Classes</th>
+                                <th>Attended</th>
+                                <th>Percentage</th>
+                                <th>Status</th>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>VLSI Design</td>
+                                <td>50</td>
+                                <td>45</td>
+                                <td>90%</td>
+                                <td>Good</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Java Programming</td>
+                                <td>45</td>
+                                <td>38</td>
+                                <td>84%</td>
+                                <td>Good</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Digital Electronics</td>
+                                <td>55</td>
+                                <td>48</td>
+                                <td>87%</td>
+                                <td>Good</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Communication System</td>
+                                <td>40</td>
+                                <td>32</td>
+                                <td>80%</td>
+                                <td>Good</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Embedded System</td>
+                                <td>35</td>
+                                <td>26</td>
+                                <td>74%</td>
+                                <td>Need Improvement</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Radar Engineering</td>
+                                <td>30</td>
+                                <td>25</td>
+                                <td>83%</td>
+                                <td>Good</td>
+
+                            </tr>
+                        </table>
+                    </div>
+                    <br>
+
+            </section>
+
+            <!-- Exams Section -->
+            <section id="exams" class="page">
+
+                <h1>Exams</h1>
+                <br>
+                <div class="cards">
+
+                    <div class="card">
+                        <div class="card-icon">📝</div>
+                        <h3>Upcoming</h3>
+                        <h1>3</h1>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">✅</div>
+                        <h3>Completed</h3>
+                        <h1>3</h1>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">📊</div>
+                        <h3>Average</h3>
+                        <h1>82%</h1>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">📅</div>
+                        <h3>Next Exam</h3>
+                        <h1>20 Jul</h1>
+                    </div>
+
+                </div>
+                <!-- <div class="cards_1">
+                    <div class="card_1">
+                        <h2>Exam Information</h2><br>
+                        <p><strong>Exam Type :</strong> Semester End Examination</p>
+                        <p><strong>Semester :</strong> 7th Semester</p>
+                        <p><strong>Branch :</strong> Ece</p>
+                        <P><strong>Exam Mode :</strong> Offline</P>
+                    </div>
+                </div> -->
+                <br>
+                <h2>Upcoming Exams</h2>
+                <div class="exam-grid">
+
+                    <div class="exam-card">
+
+                        <h3>📡 Communication Systems</h3>
+
+                        <p><strong>Date:</strong> 23 July 2026</p>
+
+                        <p><strong>Time:</strong> 10:00 AM</p>
+
+                        <span class="exam-badge">Upcoming</span>
+
+                    </div>
+
+                    <div class="exam-card">
+
+                        <h3>🤖 Embedded System</h3>
+
+                        <p><strong>Date:</strong> 25 July 2026</p>
+
+                        <p><strong>Time:</strong> 10:00 AM</p>
+
+                        <span class="exam-badge">Upcoming</span>
+
+                    </div>
+
+                    <div class="exam-card">
+
+                        <h3>📶 Radar Engineering</h3>
+
+                        <p><strong>Date:</strong> 27 July 2026</p>
+
+                        <p><strong>Time:</strong> 10:00 AM</p>
+
+                        <span class="exam-badge">Upcoming</span>
+
+                    </div>
+
+                </div>
+
+                <div class="info-card">
+
+                    <h2>Exam Timetable</h2><br>
+                    <div class="table-container">
+                        <table border="1">
+
+                            <tr>
+
+                                <th>Subject</th>
+
+                                <th>Date</th>
+
+                                <th>Time</th>
+
+                                <th>Marks</th>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>VLSI Design</td>
+
+                                <td>12 July 2026</td>
+
+                                <td>10:00 AM</td>
+
+                                <td>100</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Java Programming</td>
+
+                                <td>15 July 2026</td>
+
+                                <td>2:00 PM</td>
+
+                                <td>100</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Digital Electronics</td>
+
+                                <td>20 July 2026</td>
+
+                                <td>10:00 AM</td>
+
+                                <td>100</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Communication Systems</td>
+
+                                <td>23 July 2026</td>
+
+                                <td>10:00 AM</td>
+
+                                <td>100</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Embedded Systems</td>
+
+                                <td>25 July 2026</td>
+
+                                <td>10:00 AM</td>
+
+                                <td>100</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Radar Engineering</td>
+
+                                <td>27 July 2026</td>
+
+                                <td>10:00 AM</td>
+
+                                <td>100</td>
+
+                            </tr>
+
+                        </table>
+                    </div>
+                </div>
+                <br>
+            </section>
+
+            <!-- Results Section -->
+
+            <section id="results" class="page">
+                <h1>Results</h1>
+                <br>
+                <div class="cards">
+
+                    <div class="card">
+                        <div class="card-icon">🏆</div>
+                        <h3>CGPA</h3>
+                        <h1>8.9</h1>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">📚</div>
+                        <h3>SGPA</h3>
+                        <h1>9.1</h1>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">✅</div>
+                        <h3>Passed</h3>
+                        <h1>36</h1>
+                    </div>
+
+                </div><br>
+
+                <div class="info-card">
+
+                    <h2>Semester Performance</h2><br>
+
+                    <table>
+
+                        <tr>
+                            <th>Semester</th>
+                            <th>SGPA</th>
+                        </tr>
+
+                        <tr>
+                            <td>Semester 1</td>
+                            <td>8.1</td>
+                        </tr>
+
+                        <tr>
+                            <td>Semester 2</td>
+                            <td>8.3</td>
+                        </tr>
+
+                        <tr>
+                            <td>Semester 3</td>
+                            <td>8.5</td>
+                        </tr>
+
+                        <tr>
+                            <td>Semester 4</td>
+                            <td>8.7</td>
+                        </tr>
+
+                        <tr>
+                            <td>Semester 5</td>
+                            <td>8.8</td>
+                        </tr>
+
+                        <tr>
+                            <td>Semester 6</td>
+                            <td>8.9</td>
+                        </tr>
+
+                    </table>
+
+                </div><br>
+
+                <div class="info-card">
+
+                    <h2>Semester Marks</h2><br>
+
+                    <div class="table-container">
+                        <table border="1">
+
+                            <tr>
+
+                                <th>Subject</th>
+
+                                <th>Marks</th>
+
+                                <th>Grade</th>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>VLSI Design</td>
+
+                                <td>90</td>
+
+                                <td>A+</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Java Programming</td>
+
+                                <td>85</td>
+
+                                <td>A</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Digital Electronics</td>
+
+                                <td>88</td>
+
+                                <td>A</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Communication Systems</td>
+
+                                <td>81</td>
+
+                                <td>A</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Embedded System</td>
+
+                                <td>83</td>
+
+                                <td>A</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Radar Engineering</td>
+
+                                <td>82</td>
+
+                                <td>A</td>
+
+                            </tr>
+
+                        </table>
+                    </div>
+                </div>
+                <br>
+
+            </section>
+            <!-- Settings Section -->
+
+            <section id="settings" class="page">
+
+                <h2>Settings</h2>
+
+                <div class="settings-grid">
+
+                    <!-- Appearance -->
+
+                    <div class="setting-card">
+
+                        <h3>🎨 Appearance</h3>
+
+                        <label>Theme</label>
+
+                        <select id="themeSelect" onchange="changeTheme()">
+
+                            <option value="light">🌞 Light</option>
+
+                            <option value="dark">🌙 Dark</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Security -->
+
+                    <div class="setting-card">
+
+                        <h3>🔒 Security</h3>
+
+                        <button>🔑 Change Password</button>
+
+                        <button>🛡 Enable Two-Factor Authentication</button>
+
+                        <button>📜 Login Activity</button>
+
+                        <button class="logout-btn" onclick="logout()">
+                            🚪 Logout
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- About Section -->
+
+            <section id="about" class="page">
+                <h2>About</h2>
+                <div class="about-grid">
+
+                    <div class="about-card">
+                        <h2>👤</h2>
+                        <h3>Student Profile</h3>
+                        <p>View and manage student details.</p>
+                    </div>
+
+                    <div class="about-card">
+                        <h2>📚</h2>
+                        <h3>Courses</h3>
+                        <p>View enrolled subjects.</p>
+                    </div>
+
+                    <div class="about-card">
+                        <h2>📊</h2>
+                        <h3>Attendance</h3>
+                        <p>Track attendance percentage.</p>
+                    </div>
+
+                    <div class="about-card">
+                        <h2>📝</h2>
+                        <h3>Results</h3>
+                        <p>View marks and CGPA.</p>
+                    </div>
+
+                </div>
+                <br>
+                <div class="info-card">
+
+                    <h2>Project Information</h2><br>
+
+                    <table>
+
+                        <tr>
+
+                            <th>Version</th>
+
+                            <td>1.0</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <th>Technology</th>
+
+                            <td>HTML, CSS, JavaScript</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <th>College</th>
+
+                            <td>MITS</td>
+
+                        </tr>
+
+                    </table>
+
+                </div>
+                <br>
+
+            </section>
+
+            <!-- Contact Section -->
+
+            <section id="contact" class="page">
+                <div class="contact-grid">
+
+                    <div class="contact-card">
+
+                        <h2>📞 Contact Information</h2>
+
+                        <p><strong>📍 Address:</strong> MITS, Madanapalle</p>
+
+                        <p><strong>📧 Email:</strong> support@mits.edu.in</p>
+
+                        <p><strong>📱 Phone:</strong> +91 98765 43210</p>
+
+                        <p><strong>🕒 Office Hours:</strong> Mon - Sat (9:00 AM - 5:00 PM)</p>
+
+                    </div>
+                </div>
+                <br><br>
+                <div class="contact-card">
+
+                    <h2>✉️ Send a Message</h2>
+
+                    <input type="text" id="contactName" placeholder="Your Name">
+
+                    <input type="email" id="contactEmail" placeholder="Your Email">
+
+                    <input type="text" id="contactSubject" placeholder="Subject">
+
+                    <textarea id="contactMessage" rows="5" placeholder="Enter your message"></textarea>
+
+                    <button onclick="sendMessage()">
+
+                        Send Message
+
+                    </button>
+
+                </div>
+
+
+            </section>
+        </main>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
